@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.yuyan.imemodule.ui.fragment.HomeFragment"
+        android:label="首页"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_practice"
+        android:name="com.yuyan.imemodule.ui.fragment.PracticeFragment"
+        android:label="实战"
+        tools:layout="@layout/fragment_practice" />
+
+    <fragment
+        android:id="@+id/navigation_acquisition"
+        android:name="com.yuyan.imemodule.ui.fragment.AcquisitionFragment"
+        android:label="获客"
+        tools:layout="@layout/fragment_acquisition" />
+
+    <fragment
+        android:id="@+id/navigation_me"
+        android:name="com.yuyan.imemodule.ui.fragment.MineFragment"
+        android:label="我的"
+        tools:layout="@layout/fragment_mine" />
+</navigation>

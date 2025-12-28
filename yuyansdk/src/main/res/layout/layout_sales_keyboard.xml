@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="6dp">
+
+    <!-- Top Input Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <EditText
+            android:id="@+id/et_input_proxy"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_edit_text_radius"
+            android:hint="先粘贴客户的问题"
+            android:textSize="13sp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColorHint="#999999"
+            android:singleLine="true"/>
+
+        <Button
+            android:id="@+id/btn_paste"
+            android:layout_width="52dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_btn_brand_green_radius"
+            android:text="粘贴"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"/>
+    </LinearLayout>
+
+    <!-- Toolbar Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <CheckBox
+            android:id="@+id/cb_deep_think"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DeepSeek深度思考"
+            android:textSize="10sp"
+            android:buttonTint="@color/brand_green"
+            android:paddingStart="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_select_customer"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:text="选客户 ∨"
+            android:background="@drawable/bg_btn_white_radius"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:gravity="center"
+            android:textSize="10sp"
+            android:layout_marginStart="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_select_product"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:text="选产品 ∨"
+            android:background="@drawable/bg_btn_white_radius"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:gravity="center"
+            android:textSize="10sp"
+            android:layout_marginStart="4dp"/>
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/tv_percentage"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:text="70%"
+            android:background="@drawable/bg_circle_brand_green"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textSize="9sp"/>
+    </LinearLayout>
+
+    <!-- Tabs Row -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="4dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/btn_switch_to_typing"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:text="打字键盘"
+                android:textSize="11sp"
+                android:background="@drawable/bg_btn_white_radius"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/btn_tab_help_reply"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="6dp"
+                android:text="帮你回"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_btn_brand_green_radius"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/btn_tab_opening"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="6dp"
+                android:text="开场白"
+                android:textSize="11sp"
+                android:background="@drawable/bg_btn_white_radius"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/btn_tab_custom_script"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="6dp"
+                android:text="⊘定制产品话术"
+                android:textSize="10sp"
+                android:textColor="#999999"
+                android:background="@drawable/bg_chip_grey_radius"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/btn_tab_polish"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="6dp"
+                android:text="⊘润色"
+                android:textSize="10sp"
+                android:textColor="#999999"
+                android:background="@drawable/bg_chip_grey_radius"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:gravity="center"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Main Content Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Grid of Action Buttons -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_action_buttons"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:overScrollMode="never"/>
+
+        <!-- Right Function Keys -->
+        <LinearLayout
+            android:layout_width="52dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginStart="4dp">
+
+            <ImageButton
+                android:id="@+id/btn_delete"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:src="@drawable/ic_menu_delete"
+                android:scaleType="center"
+                android:background="@drawable/bg_btn_white_radius"
+                android:layout_marginBottom="3dp"/>
+
+            <Button
+                android:id="@+id/btn_newline"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="换行"
+                android:background="@drawable/bg_btn_white_radius"
+                android:layout_marginBottom="3dp"
+                android:textSize="12sp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"/>
+
+            <Button
+                android:id="@+id/btn_send"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1.2"
+                android:text="发送"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_btn_brand_green_radius"
+                android:textSize="12sp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
